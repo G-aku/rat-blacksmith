@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dxm4g38k2datq"]
+
+[ext_resource type="Shader" uid="uid://i4nn2cv8s4l4" path="res://assets/shaders/cel_shading.gdshader" id="1_n8tnh"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_n8tnh")
+shader_parameter/albedo_color = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/use_stepped = true
+shader_parameter/steps = 1.5
+shader_parameter/step_smoothness = 0.0
+shader_parameter/shadow_tint = Color(0, 0.56666654, 0.85, 1)
+shader_parameter/shadow_tint_amount = 1.0
+shader_parameter/specular = 0.0
+shader_parameter/normal_strength = 0.0
+shader_parameter/use_rim = true
+shader_parameter/rim_color = Color(1, 1, 1, 1)
+shader_parameter/rim_amount = 1.0
+shader_parameter/rim_smoothness = 0.0
+shader_parameter/rim_mask_shadow = 1.0
+shader_parameter/rim_blend = 1.0
+shader_parameter/use_pattern = true
+shader_parameter/pattern_uv_mode = 2
+shader_parameter/pattern_tiling = 32.0
+shader_parameter/pattern_amount = 0.5
+shader_parameter/pattern_smoothness = 0.5
+shader_parameter/pattern_blend = 0.2

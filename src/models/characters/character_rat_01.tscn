@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://drneb0m4a35em"]
+
+[ext_resource type="PackedScene" uid="uid://dtnnaqwgy3vt0" path="res://assets/art/models/characters/character_rat_01.glb" id="1_vor6m"]
+[ext_resource type="Material" uid="uid://dxm4g38k2datq" path="res://assets/materials/cel_light_gray.tres" id="2_blvwi"]
+[ext_resource type="Material" uid="uid://jhr1uswwa2al" path="res://assets/materials/cel_dark_gray.tres" id="3_yues6"]
+[ext_resource type="Material" uid="uid://pioi34jcex65" path="res://assets/materials/cel_pink.tres" id="5_a4afa"]
+[ext_resource type="Material" uid="uid://ioqk8wmsc6xk" path="res://assets/materials/cel_red.tres" id="6_vfsvi"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kydwt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jq00c"]
+albedo_color = Color(0, 0, 0, 1)
+
+[node name="character_rat_01" unique_id=2027077085 instance=ExtResource("1_vor6m")]
+
+[node name="Ear_L" parent="." index="0" unique_id=2075640692]
+surface_material_override/0 = ExtResource("2_blvwi")
+
+[node name="Ear_R" parent="." index="1" unique_id=827397550]
+surface_material_override/0 = ExtResource("2_blvwi")
+
+[node name="Eye_L" parent="." index="2" unique_id=1301162876]
+cast_shadow = 0
+surface_material_override/0 = SubResource("StandardMaterial3D_kydwt")
+
+[node name="Eye_R" parent="." index="3" unique_id=1743051240]
+cast_shadow = 0
+surface_material_override/0 = SubResource("StandardMaterial3D_kydwt")
+
+[node name="Foot_L" parent="." index="4" unique_id=1873637510]
+surface_material_override/0 = ExtResource("3_yues6")
+
+[node name="Foot_R" parent="." index="5" unique_id=1388469975]
+surface_material_override/0 = ExtResource("3_yues6")
+
+[node name="Hand_L" parent="." index="6" unique_id=1273742741]
+surface_material_override/0 = ExtResource("2_blvwi")
+
+[node name="Hand_R" parent="." index="7" unique_id=1905760699]
+surface_material_override/0 = ExtResource("2_blvwi")
+
+[node name="Head" parent="." index="8" unique_id=362509702]
+surface_material_override/0 = ExtResource("2_blvwi")
+
+[node name="Iris_L" parent="." index="9" unique_id=386237610]
+cast_shadow = 0
+surface_material_override/0 = SubResource("StandardMaterial3D_jq00c")
+
+[node name="Iris_R" parent="." index="10" unique_id=1852614001]
+cast_shadow = 0
+surface_material_override/0 = SubResource("StandardMaterial3D_jq00c")
+
+[node name="Tail" parent="." index="11" unique_id=1233577181]
+surface_material_override/0 = ExtResource("5_a4afa")
+
+[node name="Torso" parent="." index="12" unique_id=688738516]
+surface_material_override/0 = ExtResource("6_vfsvi")
