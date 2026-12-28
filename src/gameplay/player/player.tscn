@@ -1,14 +1,31 @@
 [gd_scene format=3 uid="uid://8f12eb703rq2"]
 
+[ext_resource type="Script" uid="uid://cskjhslp6qu17" path="res://src/gameplay/player/player.gd" id="1_64h4j"]
 [ext_resource type="PackedScene" uid="uid://drneb0m4a35em" path="res://src/models/characters/character_rat_01.tscn" id="1_kh5p4"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_w6qeh"]
 radius = 0.4
 
+[sub_resource type="Gradient" id="Gradient_kh5p4"]
+interpolation_mode = 1
+colors = PackedColorArray(0, 0, 0, 0.78431374, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_l0o3j"]
+gradient = SubResource("Gradient_kh5p4")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.8, 0.2)
+metadata/_snap_enabled = true
+
 [node name="Player" type="CharacterBody3D" unique_id=594872374]
+script = ExtResource("1_64h4j")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1004256372]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_w6qeh")
 
-[node name="character_rat_01" parent="." unique_id=2027077085 instance=ExtResource("1_kh5p4")]
+[node name="Model" parent="." unique_id=2027077085 instance=ExtResource("1_kh5p4")]
+
+[node name="Decal" type="Decal" parent="." unique_id=1099644788]
+size = Vector3(1, 0.1, 1)
+texture_albedo = SubResource("GradientTexture2D_l0o3j")
