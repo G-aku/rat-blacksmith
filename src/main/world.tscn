@@ -1,7 +1,18 @@
 [gd_scene format=3 uid="uid://qd2ba6uxp7kf"]
 
+[ext_resource type="PackedScene" uid="uid://8f12eb703rq2" path="res://src/gameplay/player/player.tscn" id="1_vk6v0"]
+
 [node name="World" type="Node3D" unique_id=589819927]
 
 [node name="Scenario" type="Node3D" parent="." unique_id=80730541]
 
 [node name="Entities" type="Node3D" parent="." unique_id=385529295]
+
+[node name="Player" parent="Entities" unique_id=594872374 instance=ExtResource("1_vk6v0")]
+
+[node name="CameraPivot" type="Node3D" parent="Entities" unique_id=335236497]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 5, -9)
+
+[node name="Camera3D" type="Camera3D" parent="Entities/CameraPivot" unique_id=1891845093]
+transform = Transform3D(1, 0, 0, 0, 0.9396926, 0.34202012, 0, -0.34202012, 0.9396926, 0, 0, 0)
+fov = 80.0
